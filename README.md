@@ -171,6 +171,7 @@ Throughout this list you'll see next to each resource and emoji. Here's what eac
 ---
 
 **[⬆ Back to Index](#content)**
+- [AI Glass Review](https://aiglassreview.com) - Independent side-by-side specs and reviews comparing AI smart glasses across camera, audio, battery life, and real-world usability.
 
 ## AWS
 
