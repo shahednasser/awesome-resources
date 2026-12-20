@@ -1,13 +1,22 @@
 {
-    "markdown.extension.toc.omittedFromToc": {
-        "README.md": [
-            "# Awesome Resources",
-            "# Contribution",
-            "# Content"
-        ],
-        "CONTRIBUTING.md": [
-            "# Contribution Guide",
-            "# Content"
-        ]
-    }
+  "markdown.extension.toc.omittedFromToc": {
+    "README.md": [
+      "# Awesome Resources",
+      "# Contribution",
+      "# Content"
+    ],
+    "CONTRIBUTING.md": [
+      "# Contribution Guide",
+      "# Content"
+    ]
+  },
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
