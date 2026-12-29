@@ -1370,6 +1370,7 @@ Throughout this list you'll see next to each resource and emoji. Here's what eac
 - :wrench: [Carbon](https://carbon.now.sh/): Create and share beautiful images of your source code. (An alternative of [Ray.so](https://ray.so/))
 - :wrench: [Milanote](https://milanote.com): Organize your creative ideas into visual boards
 - :wrench: [Quicktype](https://app.quicktype.io/): Instantly parse JSON in any language
+- :wrench: [QuorumProof Free Tools](https://quorumproof.com/tools/): Browser-based spreadsheet comparison, rounding, hash verification, and database lifecycle utilities with zero sign-up
 
 ### Talks and Podcasts
 
