@@ -1279,6 +1279,7 @@ Throughout this list you'll see next to each resource and emoji. Here's what eac
 - :video_camera: [Frontend with HTML CSS JS & Browser APIs](https://youtube.com/playlist?list=PL-Jc9J83PIiHU9RkY9sfh3G64-bd0ptvC)
 - :bulb: [Frontendmentor.io Design To Code Frontend Challenges](https://www.frontendmentor.io)
 - :bulb: [Codewell.cc Design To Code Frontend Challenges](https://www.codewell.cc)
+- :bulb: [imgtosvg](https://imgtosvg.app/) - Free, browser-local WebAssembly converter for tracing PNG, JPG, and WebP images into SVG, PDF, DXF, and EPS with no uploads or sign-up.
 
 ---
 
